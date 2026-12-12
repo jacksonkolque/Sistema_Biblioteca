@@ -2,7 +2,9 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
 
-package com.jackson.sistema_biblioteca;
+package com.jackson.datos;
+
+import com.jackson.vista.FrmPrincipal;
 
 /**
  *
@@ -11,6 +13,9 @@ package com.jackson.sistema_biblioteca;
 public class Sistema_Biblioteca {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
-    }
+        
+        java.awt.EventQueue.invokeLater(()->{
+            new FrmPrincipal().setVisible(true);
+        });
+}
 }
