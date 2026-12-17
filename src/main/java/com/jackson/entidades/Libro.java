@@ -3,8 +3,8 @@ package com.jackson.entidades;
 public class Libro {
     private int idLibro;
     private String titulo;
-    private Autor autor;
-    private Categoria categoria;
+    private Autor autor;  //ejemplo: Libro libro1= new Libro(1,"nombre",autor1,....)
+    private Categoria categoria;//System.out.println(libro1.getAutor().getNombre());
     private int stock;
     
     public Libro (int idLibro, String titulo, int stock, Autor autor, Categoria categoria){
@@ -31,6 +31,10 @@ public class Libro {
         return titulo;
     }
 
+    public void setTitulo(String titulo) {
+        this.titulo = titulo;
+    }
+    
     public int getStock() {
         return stock;
     }

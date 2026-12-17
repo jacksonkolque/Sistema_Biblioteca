@@ -10,4 +10,27 @@
         <maven.compiler.release>25</maven.compiler.release>
         <exec.mainClass>com.jackson.sistema_biblioteca.Sistema_Biblioteca</exec.mainClass>
     </properties>
+    <!-- AGREGAR DESDE AQUÍ -->
+<dependencies>
+<!-- Driver SQL Server / Windows Authentication-->
+<dependency>
+<groupId>com.microsoft.sqlserver</groupId>
+<artifactId>mssql-jdbc</artifactId>
+<version>12.6.1.jre11</version>
+</dependency>
+<!-- Driver Base Datos MySql -->
+<dependency>
+<groupId>com.mysql</groupId>
+<artifactId>mysql-connector-j</artifactId>
+<!--<version>8.3.0</version>-->
+<version>26.10.0</version>
+</dependency>
+<!-- Dependencia de JCalendar para Java Swing -->
+<dependency>
+<groupId>com.toedter</groupId>
+<artifactId>jcalendar</artifactId>
+<version>1.4</version>
+</dependency>
+</dependencies>
+<!-- HASTA AQUÍ -->
 </project>

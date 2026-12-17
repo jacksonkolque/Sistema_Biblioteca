@@ -3,14 +3,12 @@ package com.jackson.entidades;
 
 public class Autor {
     private int idautor;
-    private String nombre;
-    private String apellido;
+    private String nombreApelli;
     private String nacionalidad;
     
-    public Autor (int idAutor,String nombre,String apellido,String nacionalidad){
+    public Autor (int idAutor,String nombreApelli,String nacionalidad){
         this.idautor=idAutor;
-        this.nombre=nombre;
-        this.apellido=apellido;
+        this.nombreApelli=nombreApelli;
         this.nacionalidad=nacionalidad;
     }
 
@@ -18,21 +16,24 @@ public class Autor {
         return idautor;
     }
 
-    public String getNombre() {
-        return nombre;
-    }
-
-    public String getApellido() {
-        return apellido;
+    public String getNombreApelli() {
+        return nombreApelli;
     }
 
     public String getNacionalidad() {
         return nacionalidad;
     }
 
-    @Override
-    public String toString() {
-        return nombre+""+apellido; // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/OverriddenMethodBody
+    public void setIdautor(int idautor) {
+        this.idautor = idautor;
+    }
+
+    public void setNombreApelli(String nombreApelli) {
+        this.nombreApelli = nombreApelli;
+    }
+
+    public void setNacionalidad(String nacionalidad) {
+        this.nacionalidad = nacionalidad;
     }
     
     

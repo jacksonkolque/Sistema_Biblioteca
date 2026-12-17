@@ -3,16 +3,14 @@ package com.jackson.entidades;
 
 public class Usuario {
     private int idUsuario;
-    private String nombre;
-    private String apellido;
+    private String nombreApelli;
     private String dni;
     private String telefono;
     
-    public Usuario (int idUsuario, String nombre,   String apellido, String dni, String telefono){
-        this.apellido=apellido;
+    public Usuario (int idUsuario, String nombreApelli, String dni, String telefono){
         this.dni=dni;
         this.idUsuario=idUsuario;
-        this.nombre=nombre;
+        this.nombreApelli=nombreApelli;
         this.telefono=telefono;
     }
 
@@ -20,13 +18,10 @@ public class Usuario {
         return idUsuario;
     }
 
-    public String getNombre() {
-        return nombre;
+    public String getNombreApelli() {
+        return nombreApelli;
     }
 
-    public String getApellido() {
-        return apellido;
-    }
 
     public String getDni() {
         return dni;
@@ -34,11 +29,6 @@ public class Usuario {
 
     public String getTelefono() {
         return telefono;
-    }
-
-    @Override
-    public String toString() {
-        return nombre+""+apellido; // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/OverriddenMethodBody
     }
     
     
