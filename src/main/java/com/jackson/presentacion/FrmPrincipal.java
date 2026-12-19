@@ -124,7 +124,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
-        jLabel2.setText("Access No.");
+        jLabel2.setText("Codigo Libro");
 
         jLabel3.setText("Título");
 
@@ -238,7 +238,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
                                 .addComponent(btnEliminar)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                                 .addComponent(btnGuardar)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 106, Short.MAX_VALUE)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 118, Short.MAX_VALUE)
                                 .addComponent(jLabel11)))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -328,6 +328,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
             }
             
         };
+        modelo.addColumn("Codigo");
         modelo.addColumn("Nombre Libro");
         modelo.addColumn("Autor");
         modelo.addColumn("Categoria");
@@ -389,7 +390,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
             cbCategoria.setSelectedIndex(0);
         }
         TxtAutor.setText("");
-        jsFecha.getChangeListeners();
+        //jsFecha.getChangeListeners();
     }
     
     private void gestionarBotones(boolean modificar, boolean eliminar){
