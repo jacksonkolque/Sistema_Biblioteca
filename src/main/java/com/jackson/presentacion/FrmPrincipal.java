@@ -129,7 +129,20 @@ public class FrmPrincipal extends javax.swing.JFrame {
         scrAutores = new javax.swing.JScrollPane();
         tblAutores = new javax.swing.JTable();
         panelCategorias = new javax.swing.JPanel();
-        panelPrestamos = new javax.swing.JPanel();
+        jLabel24 = new javax.swing.JLabel();
+        txtCodCategoria = new javax.swing.JTextField();
+        jLabel25 = new javax.swing.JLabel();
+        txtNombreCategoria = new javax.swing.JTextField();
+        jLabel26 = new javax.swing.JLabel();
+        txtDescCategoria = new javax.swing.JTextField();
+        btnNuevoCategoria = new javax.swing.JButton();
+        btnGuardarCategoria = new javax.swing.JButton();
+        btnEditarCategoria = new javax.swing.JButton();
+        btnEliminarCategoria = new javax.swing.JButton();
+        jLabel27 = new javax.swing.JLabel();
+        txtBuscarCategoria = new javax.swing.JTextField();
+        scrCategorias = new javax.swing.JScrollPane();
+        tblCategorias = new javax.swing.JTable();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
@@ -347,7 +360,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
                                 .addComponent(btnEliminar)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                                 .addComponent(btnGuardar)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 186, Short.MAX_VALUE)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 202, Short.MAX_VALUE)
                                 .addComponent(jLabel11)))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addGroup(panelLibrosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -490,7 +503,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
                             .addComponent(jLabel14)
                             .addGap(18, 18, 18)
                             .addComponent(jsFechaPrestamo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))))
-                .addGap(0, 92, Short.MAX_VALUE))
+                .addGap(0, 108, Short.MAX_VALUE))
         );
         panelPrestatariosLayout.setVerticalGroup(
             panelPrestatariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -613,7 +626,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
                         .addComponent(jLabel16)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(txtNombreApelli, javax.swing.GroupLayout.PREFERRED_SIZE, 288, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addContainerGap(175, Short.MAX_VALUE))
+                .addContainerGap(191, Short.MAX_VALUE))
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, panelUsuariosLayout.createSequentialGroup()
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addComponent(jLabel19)
@@ -720,7 +733,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
                         .addComponent(btnNuevoAutor, javax.swing.GroupLayout.PREFERRED_SIZE, 142, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(36, 36, 36)
                         .addComponent(btnGuardarAutor, javax.swing.GroupLayout.PREFERRED_SIZE, 142, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 36, Short.MAX_VALUE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 52, Short.MAX_VALUE)
                         .addComponent(btnEditarAutor, javax.swing.GroupLayout.PREFERRED_SIZE, 142, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(18, 18, 18)
                         .addComponent(btnEliminarAutor, javax.swing.GroupLayout.PREFERRED_SIZE, 142, javax.swing.GroupLayout.PREFERRED_SIZE)
@@ -766,31 +779,113 @@ public class FrmPrincipal extends javax.swing.JFrame {
 
         panelContenedor.add(panelAutores, "card5");
 
+        jLabel24.setText("Código :");
+
+        jLabel25.setText(" Nombre :  ");
+
+        jLabel26.setText("Descripción :");
+
+        btnNuevoCategoria.setText("Nuevo");
+
+        btnGuardarCategoria.setText("Guardar");
+
+        btnEditarCategoria.setText("Editar");
+
+        btnEliminarCategoria.setText("Eliminar");
+
+        jLabel27.setText("Buscar :");
+
+        tblCategorias.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+                {null, null, null},
+                {null, null, null},
+                {null, null, null},
+                {null, null, null}
+            },
+            new String [] {
+                "Código", "Nombre", "Descripción"
+            }
+        ) {
+            boolean[] canEdit = new boolean [] {
+                false, true, true
+            };
+
+            public boolean isCellEditable(int rowIndex, int columnIndex) {
+                return canEdit [columnIndex];
+            }
+        });
+        scrCategorias.setViewportView(tblCategorias);
+
         javax.swing.GroupLayout panelCategoriasLayout = new javax.swing.GroupLayout(panelCategorias);
         panelCategorias.setLayout(panelCategoriasLayout);
         panelCategoriasLayout.setHorizontalGroup(
             panelCategoriasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 846, Short.MAX_VALUE)
+            .addGroup(panelCategoriasLayout.createSequentialGroup()
+                .addGroup(panelCategoriasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addComponent(jLabel27)
+                    .addGroup(panelCategoriasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addGroup(panelCategoriasLayout.createSequentialGroup()
+                            .addGap(18, 18, 18)
+                            .addGroup(panelCategoriasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                                .addGroup(panelCategoriasLayout.createSequentialGroup()
+                                    .addComponent(jLabel26)
+                                    .addGap(18, 18, 18)
+                                    .addComponent(txtDescCategoria))
+                                .addGroup(panelCategoriasLayout.createSequentialGroup()
+                                    .addGroup(panelCategoriasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                                        .addComponent(jLabel25)
+                                        .addComponent(jLabel24))
+                                    .addGap(29, 29, 29)
+                                    .addGroup(panelCategoriasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                                        .addComponent(txtCodCategoria)
+                                        .addComponent(txtNombreCategoria, javax.swing.GroupLayout.DEFAULT_SIZE, 236, Short.MAX_VALUE)))))
+                        .addGroup(panelCategoriasLayout.createSequentialGroup()
+                            .addContainerGap()
+                            .addComponent(btnNuevoCategoria, javax.swing.GroupLayout.PREFERRED_SIZE, 142, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                            .addComponent(btnGuardarCategoria, javax.swing.GroupLayout.PREFERRED_SIZE, 142, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addGap(12, 12, 12)
+                            .addComponent(btnEditarCategoria, javax.swing.GroupLayout.PREFERRED_SIZE, 142, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                            .addComponent(btnEliminarCategoria, javax.swing.GroupLayout.PREFERRED_SIZE, 142, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                .addGap(18, 18, 18)
+                .addComponent(txtBuscarCategoria, javax.swing.GroupLayout.DEFAULT_SIZE, 234, Short.MAX_VALUE))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, panelCategoriasLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(scrCategorias)
+                .addContainerGap())
         );
         panelCategoriasLayout.setVerticalGroup(
             panelCategoriasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 700, Short.MAX_VALUE)
+            .addGroup(panelCategoriasLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(panelCategoriasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(txtCodCategoria, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jLabel24))
+                .addGap(18, 18, 18)
+                .addGroup(panelCategoriasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jLabel25)
+                    .addComponent(txtNombreCategoria, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(18, 18, 18)
+                .addGroup(panelCategoriasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel26)
+                    .addComponent(txtDescCategoria, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addGroup(panelCategoriasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btnNuevoCategoria, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnGuardarCategoria, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnEditarCategoria, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnEliminarCategoria, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addGroup(panelCategoriasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel27)
+                    .addComponent(txtBuscarCategoria, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(18, 18, 18)
+                .addComponent(scrCategorias, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(40, Short.MAX_VALUE))
         );
 
         panelContenedor.add(panelCategorias, "card6");
-
-        javax.swing.GroupLayout panelPrestamosLayout = new javax.swing.GroupLayout(panelPrestamos);
-        panelPrestamos.setLayout(panelPrestamosLayout);
-        panelPrestamosLayout.setHorizontalGroup(
-            panelPrestamosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 846, Short.MAX_VALUE)
-        );
-        panelPrestamosLayout.setVerticalGroup(
-            panelPrestamosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 700, Short.MAX_VALUE)
-        );
-
-        panelContenedor.add(panelPrestamos, "card7");
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -956,16 +1051,20 @@ System.exit(0);    }//GEN-LAST:event_btnSalirActionPerformed
     private javax.swing.JButton btnDevolver;
     private javax.swing.JButton btnEditar;
     private javax.swing.JButton btnEditarAutor;
+    private javax.swing.JButton btnEditarCategoria;
     private javax.swing.JButton btnEditarUsuario;
     private javax.swing.JButton btnEliminar;
     private javax.swing.JButton btnEliminarAutor;
+    private javax.swing.JButton btnEliminarCategoria;
     private javax.swing.JButton btnEliminarUsuario;
     private javax.swing.JButton btnGuardar;
     private javax.swing.JButton btnGuardarAutor;
+    private javax.swing.JButton btnGuardarCategoria;
     private javax.swing.JButton btnGuardarUsuario;
     private javax.swing.JButton btnLibros;
     private javax.swing.JButton btnNuevo;
     private javax.swing.JButton btnNuevoAutor;
+    private javax.swing.JButton btnNuevoCategoria;
     private javax.swing.JButton btnNuevoPrestamo;
     private javax.swing.JButton btnNuevoUsuario;
     private javax.swing.JButton btnPrestar;
@@ -991,6 +1090,10 @@ System.exit(0);    }//GEN-LAST:event_btnSalirActionPerformed
     private javax.swing.JLabel jLabel21;
     private javax.swing.JLabel jLabel22;
     private javax.swing.JLabel jLabel23;
+    private javax.swing.JLabel jLabel24;
+    private javax.swing.JLabel jLabel25;
+    private javax.swing.JLabel jLabel26;
+    private javax.swing.JLabel jLabel27;
     private javax.swing.JLabel jLabel3;
     private javax.swing.JLabel jLabel4;
     private javax.swing.JLabel jLabel5;
@@ -1009,28 +1112,33 @@ System.exit(0);    }//GEN-LAST:event_btnSalirActionPerformed
     private javax.swing.JPanel panelCategorias;
     private javax.swing.JPanel panelContenedor;
     private javax.swing.JPanel panelLibros;
-    private javax.swing.JPanel panelPrestamos;
     private javax.swing.JPanel panelPrestatarios;
     private javax.swing.JPanel panelUsuarios;
     private javax.swing.JScrollPane scrAutores;
+    private javax.swing.JScrollPane scrCategorias;
     private javax.swing.JScrollPane scrPrestamos;
     private javax.swing.JScrollPane scrUsuarios;
     private javax.swing.JScrollPane soListadoLibros;
     private javax.swing.JTable tbListaLibros;
     private javax.swing.JTable tblAutores;
+    private javax.swing.JTable tblCategorias;
     private javax.swing.JTable tblPrestamos;
     private javax.swing.JTable tblUsuarios;
     private javax.swing.JTextField txtBuscarAutor;
+    private javax.swing.JTextField txtBuscarCategoria;
     private javax.swing.JTextField txtBuscarPrestamo;
     private javax.swing.JTextField txtBuscarUsuario;
     private javax.swing.JTextField txtCodAutor;
+    private javax.swing.JTextField txtCodCategoria;
     private javax.swing.JTextField txtCodLibro;
     private javax.swing.JTextField txtCodUsuario;
+    private javax.swing.JTextField txtDescCategoria;
     private javax.swing.JTextField txtDescLibro;
     private javax.swing.JTextField txtDni;
     private javax.swing.JTextField txtNacionalidad;
     private javax.swing.JTextField txtNombreApelli;
     private javax.swing.JTextField txtNombreAutor;
+    private javax.swing.JTextField txtNombreCategoria;
     private javax.swing.JTextField txtTelefono;
     private javax.swing.JTextField txtTituLibro;
     // End of variables declaration//GEN-END:variables
