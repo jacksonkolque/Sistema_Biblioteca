@@ -97,6 +97,22 @@ public class FrmPrincipal extends javax.swing.JFrame {
         jLabel15 = new javax.swing.JLabel();
         jsFechaDevolucion = new javax.swing.JSpinner();
         panelUsuarios = new javax.swing.JPanel();
+        jLabel12 = new javax.swing.JLabel();
+        txtCodUsuario = new javax.swing.JTextField();
+        jLabel16 = new javax.swing.JLabel();
+        txtNombreApelli = new javax.swing.JTextField();
+        jLabel17 = new javax.swing.JLabel();
+        txtDni = new javax.swing.JTextField();
+        jLabel18 = new javax.swing.JLabel();
+        txtTelefono = new javax.swing.JTextField();
+        btnNuevoUsuario = new javax.swing.JButton();
+        btnGuardarUsuario = new javax.swing.JButton();
+        btnEditarUsuario = new javax.swing.JButton();
+        btnEliminarUsuario = new javax.swing.JButton();
+        txtBuscarUsuario = new javax.swing.JTextField();
+        jLabel19 = new javax.swing.JLabel();
+        scrUsuarios = new javax.swing.JScrollPane();
+        tblUsuarios = new javax.swing.JTable();
         panelAutores = new javax.swing.JPanel();
         panelCategorias = new javax.swing.JPanel();
         panelPrestamos = new javax.swing.JPanel();
@@ -317,7 +333,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
                                 .addComponent(btnEliminar)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                                 .addComponent(btnGuardar)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 126, Short.MAX_VALUE)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 128, Short.MAX_VALUE)
                                 .addComponent(jLabel11)))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addGroup(panelLibrosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -460,7 +476,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
                             .addComponent(jLabel14)
                             .addGap(18, 18, 18)
                             .addComponent(jsFechaPrestamo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))))
-                .addGap(0, 32, Short.MAX_VALUE))
+                .addGap(0, 34, Short.MAX_VALUE))
         );
         panelPrestatariosLayout.setVerticalGroup(
             panelPrestatariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -505,15 +521,123 @@ public class FrmPrincipal extends javax.swing.JFrame {
 
         panelContenedor.add(panelPrestatarios, "card3");
 
+        jLabel12.setText("Código :");
+
+        txtCodUsuario.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                txtCodUsuarioActionPerformed(evt);
+            }
+        });
+
+        jLabel16.setText("Nombres y apellidos :");
+
+        jLabel17.setText("DNI :");
+
+        jLabel18.setText("Teléfono :");
+
+        btnNuevoUsuario.setText("Nuevo");
+
+        btnGuardarUsuario.setText("Guardar");
+
+        btnEditarUsuario.setText("Editar");
+
+        btnEliminarUsuario.setText("Eliminar");
+
+        jLabel19.setText(" Buscar :");
+
+        tblUsuarios.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+                {null, null, null, null},
+                {null, null, null, null},
+                {null, null, null, null},
+                {null, null, null, null}
+            },
+            new String [] {
+                "Código", "Nombres y apellidos", "DNI", "Teléfono"
+            }
+        ) {
+            boolean[] canEdit = new boolean [] {
+                false, false, true, true
+            };
+
+            public boolean isCellEditable(int rowIndex, int columnIndex) {
+                return canEdit [columnIndex];
+            }
+        });
+        scrUsuarios.setViewportView(tblUsuarios);
+
         javax.swing.GroupLayout panelUsuariosLayout = new javax.swing.GroupLayout(panelUsuarios);
         panelUsuarios.setLayout(panelUsuariosLayout);
         panelUsuariosLayout.setHorizontalGroup(
             panelUsuariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 786, Short.MAX_VALUE)
+            .addGroup(panelUsuariosLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(panelUsuariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(panelUsuariosLayout.createSequentialGroup()
+                        .addGap(29, 29, 29)
+                        .addComponent(btnNuevoUsuario, javax.swing.GroupLayout.PREFERRED_SIZE, 142, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(32, 32, 32)
+                        .addComponent(btnGuardarUsuario, javax.swing.GroupLayout.PREFERRED_SIZE, 142, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(btnEditarUsuario, javax.swing.GroupLayout.PREFERRED_SIZE, 142, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(btnEliminarUsuario, javax.swing.GroupLayout.PREFERRED_SIZE, 142, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(panelUsuariosLayout.createSequentialGroup()
+                        .addGap(6, 6, 6)
+                        .addComponent(jLabel18)
+                        .addGap(18, 18, 18)
+                        .addComponent(txtTelefono, javax.swing.GroupLayout.PREFERRED_SIZE, 235, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(panelUsuariosLayout.createSequentialGroup()
+                        .addComponent(jLabel12)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(txtCodUsuario, javax.swing.GroupLayout.PREFERRED_SIZE, 214, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(36, 36, 36)
+                        .addComponent(jLabel17)
+                        .addGap(18, 18, 18)
+                        .addComponent(txtDni, javax.swing.GroupLayout.PREFERRED_SIZE, 265, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(panelUsuariosLayout.createSequentialGroup()
+                        .addComponent(jLabel16)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(txtNombreApelli, javax.swing.GroupLayout.PREFERRED_SIZE, 288, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addContainerGap(117, Short.MAX_VALUE))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, panelUsuariosLayout.createSequentialGroup()
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(jLabel19)
+                .addGap(18, 18, 18)
+                .addComponent(txtBuscarUsuario, javax.swing.GroupLayout.PREFERRED_SIZE, 214, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap())
+            .addComponent(scrUsuarios, javax.swing.GroupLayout.Alignment.TRAILING)
         );
         panelUsuariosLayout.setVerticalGroup(
             panelUsuariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 700, Short.MAX_VALUE)
+            .addGroup(panelUsuariosLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(panelUsuariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel12)
+                    .addComponent(txtCodUsuario, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jLabel17)
+                    .addComponent(txtDni, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addGroup(panelUsuariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel16)
+                    .addComponent(txtNombreApelli, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addGroup(panelUsuariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel18)
+                    .addComponent(txtTelefono, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(panelUsuariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btnNuevoUsuario, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnGuardarUsuario, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnEditarUsuario, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnEliminarUsuario, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addGroup(panelUsuariosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(txtBuscarUsuario, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jLabel19))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(scrUsuarios, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(70, Short.MAX_VALUE))
         );
 
         panelContenedor.add(panelUsuarios, "card4");
@@ -522,7 +646,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
         panelAutores.setLayout(panelAutoresLayout);
         panelAutoresLayout.setHorizontalGroup(
             panelAutoresLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 786, Short.MAX_VALUE)
+            .addGap(0, 788, Short.MAX_VALUE)
         );
         panelAutoresLayout.setVerticalGroup(
             panelAutoresLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -535,7 +659,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
         panelCategorias.setLayout(panelCategoriasLayout);
         panelCategoriasLayout.setHorizontalGroup(
             panelCategoriasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 786, Short.MAX_VALUE)
+            .addGap(0, 788, Short.MAX_VALUE)
         );
         panelCategoriasLayout.setVerticalGroup(
             panelCategoriasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -548,7 +672,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
         panelPrestamos.setLayout(panelPrestamosLayout);
         panelPrestamosLayout.setHorizontalGroup(
             panelPrestamosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 786, Short.MAX_VALUE)
+            .addGap(0, 788, Short.MAX_VALUE)
         );
         panelPrestamosLayout.setVerticalGroup(
             panelPrestamosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -660,6 +784,10 @@ public class FrmPrincipal extends javax.swing.JFrame {
 
     private void btnSalirActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnSalirActionPerformed
 System.exit(0);    }//GEN-LAST:event_btnSalirActionPerformed
+
+    private void txtCodUsuarioActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtCodUsuarioActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_txtCodUsuarioActionPerformed
     
         private void cargarCategoria(){
         cbCategoria.removeAllItems();
@@ -716,11 +844,15 @@ System.exit(0);    }//GEN-LAST:event_btnSalirActionPerformed
     private javax.swing.JButton btnCategorias;
     private javax.swing.JButton btnDevolver;
     private javax.swing.JButton btnEditar;
+    private javax.swing.JButton btnEditarUsuario;
     private javax.swing.JButton btnEliminar;
+    private javax.swing.JButton btnEliminarUsuario;
     private javax.swing.JButton btnGuardar;
+    private javax.swing.JButton btnGuardarUsuario;
     private javax.swing.JButton btnLibros;
     private javax.swing.JButton btnNuevo;
     private javax.swing.JButton btnNuevoPrestamo;
+    private javax.swing.JButton btnNuevoUsuario;
     private javax.swing.JButton btnPrestar;
     private javax.swing.JButton btnPrestatarios;
     private javax.swing.JButton btnSalir;
@@ -731,9 +863,14 @@ System.exit(0);    }//GEN-LAST:event_btnSalirActionPerformed
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel10;
     private javax.swing.JLabel jLabel11;
+    private javax.swing.JLabel jLabel12;
     private javax.swing.JLabel jLabel13;
     private javax.swing.JLabel jLabel14;
     private javax.swing.JLabel jLabel15;
+    private javax.swing.JLabel jLabel16;
+    private javax.swing.JLabel jLabel17;
+    private javax.swing.JLabel jLabel18;
+    private javax.swing.JLabel jLabel19;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
     private javax.swing.JLabel jLabel4;
@@ -757,12 +894,19 @@ System.exit(0);    }//GEN-LAST:event_btnSalirActionPerformed
     private javax.swing.JPanel panelPrestatarios;
     private javax.swing.JPanel panelUsuarios;
     private javax.swing.JScrollPane scrPrestamos;
+    private javax.swing.JScrollPane scrUsuarios;
     private javax.swing.JScrollPane soListadoLibros;
     private javax.swing.JTable tbListaLibros;
     private javax.swing.JTable tblPrestamos;
+    private javax.swing.JTable tblUsuarios;
     private javax.swing.JTextField txtBuscarPrestamo;
+    private javax.swing.JTextField txtBuscarUsuario;
     private javax.swing.JTextField txtCodLibro;
+    private javax.swing.JTextField txtCodUsuario;
     private javax.swing.JTextField txtDescLibro;
+    private javax.swing.JTextField txtDni;
+    private javax.swing.JTextField txtNombreApelli;
+    private javax.swing.JTextField txtTelefono;
     private javax.swing.JTextField txtTituLibro;
     // End of variables declaration//GEN-END:variables
 }
